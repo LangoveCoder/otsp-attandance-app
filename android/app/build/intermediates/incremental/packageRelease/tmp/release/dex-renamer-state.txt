@@ -1,0 +1,4 @@
+#Mon Jan 06 04:26:28 PKT 2025
+base.0=C\:\\Users\\ahmed\\Desktop\\Academy App\\attandance_app\\android\\app\\build\\intermediates\\dex\\release\\minifyReleaseWithR8\\classes.dex
+path.0=classes.dex
+renamed.0=classes.dex
